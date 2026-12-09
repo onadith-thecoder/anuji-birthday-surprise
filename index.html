@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100f2b">
+  <meta name="description" content="A little birthday universe made with care for Anuji Liyasha, from Onadith.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="A Little Universe for Anuji ✨">
+  <meta property="og:description" content="A little birthday surprise, made just for you.">
+  <title>A Little Universe for Anuji ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Welcome popup: blurs the page until Anuji presses play -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <img class="gate-kitty" src="assets/stickers/kitty.webp" alt="A cute kitten with a pink bow holding a bouquet of flowers" width="380" height="497">
+      <div class="gate-body">
+        <span class="gate-spark gate-spark-a" aria-hidden="true">✦</span>
+        <span class="gate-spark gate-spark-b" aria-hidden="true">✧</span>
+        <p class="gate-eyebrow">before we begin</p>
+        <h2 id="gate-title">Add a Little <em>Shine</em> ✨</h2>
+        <button class="gate-play" id="gate-play" type="button">
+          <span class="gate-play-icon" aria-hidden="true">▶</span><span>Play music &amp; begin</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="sky" aria-hidden="true">
+    <div class="sky-glow sky-glow-one"></div>
+    <div class="sky-glow sky-glow-two"></div>
+    <div class="moon"></div>
+    <div id="star-field" class="star-field"></div>
+    <div class="floating-hearts" id="floating-hearts"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand-mark" href="#home" aria-label="Back to beginning"><span class="brand-sparkle">✦</span> a little magic</a>
+    <div class="topbar-actions">
+      <button class="music-toggle" id="music-toggle" type="button" aria-pressed="false" aria-label="Play background music">
+        <span class="music-icon" aria-hidden="true">♫</span><span class="music-label">Play music</span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+      <span class="day-tag">A LITTLE BIRTHDAY SURPRISE <span>♡</span></span>
+    </div>
+  </header>
+
+  <main id="home">
+    <div class="progress-track" aria-label="Birthday story progress"><span id="progress-fill"></span></div>
+
+    <!-- Scene 1: the invitation -->
+    <section class="scene scene-welcome is-active" data-scene="0" aria-labelledby="welcome-title">
+      <div class="welcome-card glass-card">
+        <div class="eyebrow"><span class="eyebrow-line"></span> a tiny surprise has arrived <span class="eyebrow-line"></span></div>
+        <div class="orbital-art" aria-hidden="true">
+          <span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+          <span class="orbit-dot dot-one"></span><span class="orbit-dot dot-two"></span><span class="orbit-dot dot-three"></span>
+          <div class="gift-box"><div class="gift-lid"><span></span></div><div class="gift-body"><span class="gift-ribbon"></span></div><div class="gift-bow">♡</div></div>
+          <span class="art-star art-star-one">✦</span><span class="art-star art-star-two">✧</span><span class="art-star art-star-three">✦</span>
+        </div>
+        <p class="soft-kicker">psst... Anuji Liyasha</p>
+        <h1 id="welcome-title">Someone made<br><em>a little universe</em><br>just for you.</h1>
+        <p class="welcome-copy">It's filled with good wishes, happy little things, and a tiny bit of birthday magic.</p>
+        <button class="primary-button" type="button" data-next>
+          <span>Open your surprise</span><span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+        <p class="micro-note"><span>✦</span> take your time and enjoy every little scene <span>✦</span></p>
+      </div>
+      <div class="side-note side-note-left">TODAY IS ALL ABOUT YOU</div>
+      <div class="side-note side-note-right">SCROLLING THROUGH A LITTLE MAGIC <span>↓</span></div>
+    </section>
+
+    <!-- Scene 2: birthday reveal -->
+    <section class="scene scene-reveal" data-scene="1" aria-labelledby="birthday-title" aria-hidden="true">
+      <div class="reveal-content">
+        <div class="confetti-halo" aria-hidden="true"><span>✧</span><span>♡</span><span>✦</span><span>✧</span><span>♡</span><span>✦</span></div>
+        <p class="eyebrow">THE DAY THE WORLD GOT A LITTLE BRIGHTER</p>
+        <p class="reveal-pretitle">drumroll, please...</p>
+        <h2 id="birthday-title">Happy Birthday,<br><em>Anuji!</em></h2>
+        <p class="reveal-copy">I hope your day feels like sunshine, your favourite song, and the biggest slice of cake — all at once.</p>
+        <div class="birthday-stamp"><span class="stamp-star">✦</span><span>YOUR<br>SPECIAL<br>DAY</span><span class="stamp-heart">♡</span></div>
+        <button class="text-button" type="button" data-next>There's more <span>→</span></button>
+      </div>
+    </section>
+
+    <!-- Scene 3: photo gallery -->
+    <section class="scene scene-moments" data-scene="2" aria-labelledby="moments-title" aria-hidden="true">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW LITTLE SPARKLES</p>
+        <h2 id="moments-title">A gallery of <em>lovely things</em></h2>
+        <p>Three little snapshots, gathered here to make your day a little brighter.</p>
+      </div>
+      <div class="photo-grid">
+        <figure class="photo-card photo-card-tall" data-photo-card>
+          <img src="assets/photos/anuji-portrait.webp" alt="Anuji wearing a soft pink outfit" loading="lazy" decoding="async">
+          <div class="photo-fallback"><span class="fallback-icon">✿</span><strong>A lovely smile</strong><small>Your first little snapshot</small></div>
+          <figcaption><span>01</span> a lovely little moment</figcaption>
+        </figure>
+        <figure class="photo-card photo-card-offset" data-photo-card>
+          <img src="assets/photos/anuji-in-blue.webp" alt="Anuji in a blue dress outdoors" loading="lazy" decoding="async">
+          <div class="photo-fallback"><span class="fallback-icon">♡</span><strong>A moment in blue</strong><small>A little memory to keep</small></div>
+          <figcaption><span>02</span> a little moment in blue</figcaption>
+        </figure>
+        <figure class="photo-card photo-card-wide" data-photo-card>
+          <img src="assets/photos/anuji-with-birds.webp" alt="Anuji spending time with colourful birds" loading="lazy" decoding="async">
+          <div class="photo-fallback"><span class="fallback-icon">✧</span><strong>Feathered friends</strong><small>A bright little moment</small></div>
+          <figcaption><span>03</span> a day with feathered friends</figcaption>
+        </figure>
+      </div>
+      <div class="section-footnote"><span>♡</span> Some moments deserve their own little constellation.</div>
+      <button class="text-button" type="button" data-next>Next little surprise <span>→</span></button>
+    </section>
+
+    <!-- Scene 4: interactive cake -->
+    <section class="scene scene-cake" data-scene="3" aria-labelledby="cake-title" aria-hidden="true">
+      <div class="cake-content">
+        <p class="eyebrow">MAKE A LITTLE WISH</p>
+        <h2 id="cake-title">One cake.<br><em>A million wishes.</em></h2>
+        <p class="cake-instruction" id="cake-instruction">Tap the candles to make your birthday wish ✨</p>
+        <div class="cake-stage" id="cake-stage">
+          <div class="cake-sparkle sparkle-a">✦</div><div class="cake-sparkle sparkle-b">✧</div><div class="cake-sparkle sparkle-c">♡</div>
+          <div class="candles" aria-label="Three birthday candles">
+            <button class="candle" type="button" aria-label="Blow out candle one"><span class="flame"></span><span class="wick"></span><span class="candle-wax wax-pink"></span></button>
+            <button class="candle" type="button" aria-label="Blow out candle two"><span class="flame"></span><span class="wick"></span><span class="candle-wax wax-lilac"></span></button>
+            <button class="candle" type="button" aria-label="Blow out candle three"><span class="flame"></span><span class="wick"></span><span class="candle-wax wax-peach"></span></button>
+          </div>
+          <div class="cake-top"></div><div class="cake-body"><span class="icing-drip drip-one"></span><span class="icing-drip drip-two"></span><span class="icing-drip drip-three"></span><span class="cake-decoration">♡　✦　♡</span></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p class="wish-complete" id="wish-complete" aria-live="polite">A wish just for you is on its way. 💫</p>
+        <button class="primary-button" type="button" data-next><span>One last thing</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+
+    <!-- Scene 5: personal note -->
+    <section class="scene scene-letter" data-scene="4" aria-labelledby="letter-title" aria-hidden="true">
+      <div class="letter-layout">
+        <div class="letter-side-art" aria-hidden="true"><div class="letter-flower">✿</div><div class="letter-sparkle">✧</div><div class="letter-heart">♡</div><div class="letter-orbit"></div></div>
+        <article class="letter-card">
+          <p class="eyebrow">A NOTE, JUST FOR YOU</p>
+          <h2 id="letter-title">A little note <em>from me</em></h2>
+          <div class="letter-rule"><span>✦</span></div>
+          <div class="letter-copy">
+            <p class="letter-opening">Happy Birthday, Anuji 🎂</p>
+            <p>Some people come into your life once and stay in the quiet, good parts of it. For me, that's you.</p>
+            <p>From grade 4, to finding each other again on Facebook, to when we finally talked after all those years, you've been one of the kindest things my life has held. Sharing thoughts, playing the guitar and singing for you, and just laughing about nothing: those are memories I treasure.</p>
+            <p>On your birthday I wish you a year full of peace, laughter, and everything your heart is quietly hoping for. I hope you get all the good things you deserve and that your smile stays as bright as I remember it.</p>
+            <p>I'm glad we're friends, and I mean it. You don't owe me anything, and I'm not rushing anything. I just want you to know that I'm still here, still your friend, and still cheering for you.</p>
+            <p>Some things grow best when given time and space, and I'm happy to give both. 🌿</p>
+            <p>Happy Birthday, Anuji. 🎶</p>
+            <p class="letter-signoff">With all my warm wishes,</p>
+            <p class="signature">Onadith <span>♡</span></p>
+          </div>
+          <div class="letter-bottom"><span>MADE WITH A LITTLE EXTRA CARE</span><span>✧  ✦  ✧</span></div>
+        </article>
+      </div>
+      <div class="final-footer">
+        <div class="final-star">✦</div>
+        <p>May your year be full of beautiful little plot twists.</p>
+        <h3>Keep shining, Anuji. <span>♡</span></h3>
+        <button class="restart-button" id="restart-button" type="button">Watch the magic again ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <audio id="birthday-audio" src="assets/music/birthday-song.mp3" preload="auto" loop></audio>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
