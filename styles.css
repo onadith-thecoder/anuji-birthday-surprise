@@ -227,3 +227,5 @@ body.gate-open { overflow: hidden; }
 
 /* ===== Header: keep scrolled content from showing through ===== */
 .topbar::before { background: linear-gradient(180deg, rgba(16,15,43,.98) 0%, rgba(16,15,43,.96) 70%, rgba(16,15,43,0) 100%); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+
+.glass-card { -webkit-backdrop-filter: blur(14px); }
